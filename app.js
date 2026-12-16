@@ -148,7 +148,7 @@ document.addEventListener('DOMContentLoaded', () => {
     modalTitle.textContent = data.title;
     modalDesc.textContent = data.description;
     modalGallery.innerHTML = data.images
-      .map((src) => `<img src="${src}" alt="${data.title}" loading="lazy" />`)
+      .map((src) => `<img src="${src}" alt="${data.title}" />`)
       .join('');
 
     modal.classList.add('open');
