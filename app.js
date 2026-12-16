@@ -129,6 +129,30 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Winter Edition — Promotional Visual',
       description: 'High-impact promotional poster and social media visual featuring bold typography and dynamic liquid splash composition.',
       images: ['./winter-edition.jpg']
+    },
+    arena: {
+      category: 'Logo Design',
+      title: 'Arena Hotel — Brand Mark',
+      description: 'Custom monogram logo for Arena Hotel combining architectural lines with modern hospitality elegance.',
+      images: ['./arena-hotel.jpg']
+    },
+    pixora: {
+      category: 'Logo Design / Brand Identity',
+      title: 'Pixora Studio — Visual Identity',
+      description: 'Geometric pixel-inspired P mark and clean wordmark designed for Pixora Studio.',
+      images: ['./pixora-studio.jpg']
+    },
+    lunastore: {
+      category: 'Brand Identity / Logo Design',
+      title: 'Luna Store — Brand Mark',
+      description: 'Distinctive L-orbit monogram and wordmark application for Luna Store.',
+      images: ['./luna-store.jpg']
+    },
+    satuberg: {
+      category: 'Logo Design',
+      title: 'Satuberg — Brand Mascot & Logo',
+      description: 'Playful planetary burger illustration and bold custom wordmark for Satuberg.',
+      images: ['./satuberg-logo.jpg']
     }
   };
 
