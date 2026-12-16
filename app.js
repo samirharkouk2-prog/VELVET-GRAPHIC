@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
   menuToggle.addEventListener('click', () => toggleMenu());
   mobileLinks.forEach((link) => link.addEventListener('click', () => toggleMenu(true)));
 
-  // 3. Scroll Reveal Animations
+  // 3. Scroll Reveal Animations (with immediate fallback so nothing stays opacity: 0)
   const revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
@@ -43,12 +43,32 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0.01, rootMargin: '200px 0px 200px 0px' }
     );
     revealEls.forEach((el) => observer.observe(el));
   } else {
     revealEls.forEach((el) => el.classList.add('visible'));
   }
+
+  // Diagnostic helper for DevTools console: __diagnoseImages()
+  window.__diagnoseImages = () => {
+    const report = Array.from(document.querySelectorAll('img')).map((img) => {
+      const rect = img.getBoundingClientRect();
+      const style = window.getComputedStyle(img);
+      return {
+        src: img.getAttribute('src'),
+        complete: img.complete,
+        naturalWidth: img.naturalWidth,
+        naturalHeight: img.naturalHeight,
+        renderedWidth: Math.round(rect.width),
+        renderedHeight: Math.round(rect.height),
+        visibility: style.visibility,
+        opacity: style.opacity
+      };
+    });
+    console.table(report);
+    return report;
+  };
 
   // 5. Portfolio Category Filtering
   const filterBtns = document.querySelectorAll('.filter-btn');
