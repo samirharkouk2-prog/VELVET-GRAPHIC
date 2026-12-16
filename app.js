@@ -78,8 +78,8 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'RUKN (ركن) — Visual Identity',
       description: 'Bilingual Arabic and Latin brand identity featuring custom architectural emblem, warm kraft paper, and dark espresso gold-foil applications.',
       images: [
-        'images/rukn-dark.png',
-        'images/rukn-beige.png'
+        './rukn-dark.png',
+        './rukn-beige.png'
       ]
     },
     luna: {
@@ -87,28 +87,28 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'LUNA — Brand Identity System',
       description: 'Case study exploring how a single letter and orbital negative space became a simple, memorable, and scalable visual identity.',
       images: [
-        'images/luna-case-study.jpg',
-        'images/luna-brief.jpg',
-        'images/luna-idea.jpg'
+        './luna-case-study.jpg',
+        './luna-brief.jpg',
+        './luna-idea.jpg'
       ]
     },
     tempo: {
       category: 'Logo Design',
       title: 'Tempo — Custom Wordmark',
       description: 'Minimalist custom wordmark logo featuring rhythmic geometric letterforms on a deep charcoal-brown canvas.',
-      images: ['images/tempo-logo.jpg']
+      images: ['./tempo-logo.jpg']
     },
     nasa: {
       category: 'Logo Design / Concept',
       title: 'NASA — Logo Redesign Concept',
       description: 'A modern reinterpretation of the iconic NASA emblem, comparing the original mark with Velvet Graphic’s streamlined creation.',
-      images: ['images/nasa-redesign.jpg']
+      images: ['./nasa-redesign.jpg']
     },
     winter: {
       category: 'Flyers & Social Media',
       title: 'Winter Edition — Promotional Visual',
       description: 'High-impact promotional poster and social media visual featuring bold typography and dynamic liquid splash composition.',
-      images: ['images/winter-edition.jpg']
+      images: ['./winter-edition.jpg']
     }
   };
 
